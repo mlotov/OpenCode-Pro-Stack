@@ -34,6 +34,44 @@ OpenCode умеет подхватывать skills из папок с `SKILL.md
 
 ```bash
 # Superpowers (OpenCode ≥ 2.0.4) — в opencode.json:
+Порядок: процесс + MCP → coder → designer. Не ставь всё сразу.
+
+1. CORE
+Название	Репо	Зачем
+Context7	upstash/context7	Актуальные доки API
+GitHub MCP	github/github-mcp-server	Issues, PR, ветки
+Playwright MCP	microsoft/playwright-mcp	Браузер, тесты UI
+Chrome DevTools MCP	ChromeDevTools/chrome-devtools-mcp	DOM, Network, перф
+Headroom (опц.)	headroomlabs-ai/headroom	Сжатие контекста
+2. CODER
+Название	Репо	Приоритет
+Superpowers	obra/superpowers	Обязательно (plugin)
+Addy Osmani	addyosmani/agent-skills	Production / review
+Matt Pocock	mattpocock/skills	TypeScript (выборочно)
+Vercel Skills	vercel-labs/agent-skills	React / web guidelines
+Serena	oraios/serena	MCP, семантика кода
+Graphify	Graphify-Labs/graphify	Граф проекта
+Ponytail	DietrichGebert/ponytail	Опционально
+3. DESIGNER
+Название	Репо	Приоритет
+UI UX Pro Max	nextlevelbuilder/ui-ux-pro-max-skill	★★★
+Impeccable	pbakaus/impeccable	★★★ npx impeccable install
+Frontend Design	anthropics/…/frontend-design	★★★
+Taste Skill	Leonxlnx/taste-skill	опционально
+Brand Guidelines	anthropics/…/brand-guidelines	опционально
+Минимум Designer: Pro Max + Impeccable + Frontend Design.
+
+Структура
+text
+.opencode/skills/   # плоские папки с SKILL.md
+opencode.json       # plugins + mcp.servers
+Порядок установки
+Superpowers + Context7 + GitHub
+Playwright (± DevTools)
+Serena + Graphify
+Coder skills выборочно
+Designer: Pro Max → Impeccable → Frontend Design
+Headroom / Taste / Brand / Ponytail — по необходимости
 # "plugins": ["superpowers@git+https://github.com/obra/superpowers.git"]
 
 opencode mcp add playwright -- npx -y @playwright/mcp
