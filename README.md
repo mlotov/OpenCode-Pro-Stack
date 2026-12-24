@@ -35,7 +35,11 @@ OpenCode умеет подхватывать skills из папок с `SKILL.md
 
 1. CORE
 | Название |	Репо |	Зачем |
+|------|------|------|
 | Context7 |	upstash/context7 |	Актуальные доки API |
+
+---
+
 GitHub MCP	github/github-mcp-server	Issues, PR, ветки
 Playwright MCP	microsoft/playwright-mcp	Браузер, тесты UI
 Chrome DevTools MCP	ChromeDevTools/chrome-devtools-mcp	DOM, Network, перф
