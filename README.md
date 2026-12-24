@@ -1,1 +1,41 @@
-# OpenCode-Pro-Stack
+# OpenCode Pro Stack
+
+> Кураторский каталог топовых **Skills** и **MCP** для [OpenCode](https://opencode.ai) — чтобы агент работал как Senior Full-Stack + UI/UX через код.
+
+Не «ещё 200 skills». Только то, что реально усиливает процесс, код и дизайн интерфейсов.
+
+---
+
+## Зачем этот репозиторий
+
+OpenCode умеет подхватывать skills из папок с `SKILL.md` и MCP-серверы из конфига.  
+Проблема: skills много, description пересекаются, агент путается.
+
+Этот каталог — **проверенный pro-стек** из трёх слоёв:
+
+| Слой | Роль |
+|------|------|
+| **CORE** | Инфраструктура: доки, GitHub, браузер, контекст |
+| **CODER** | Процесс, архитектура, TypeScript, рефакторинг |
+| **DESIGNER** | UI/UX **в коде** (не генерация картинок) |
+
+---
+
+## Как это работает в OpenCode
+
+1. **Skill** = папка с `SKILL.md`. Агенту сначала видны `name` + `description`. Полный текст — по задаче.
+2. Пути: `.opencode/skills/<имя>/` · `~/.config/opencode/skills/<имя>/` · также `.claude/skills/`, `.agents/skills/`
+3. **MCP** — только через `opencode.json` / `opencode mcp add`, не в папки skills.
+4. Меньше пересекающихся description → лучше выбор skill.
+
+---
+
+## Быстрый старт
+
+```bash
+# Superpowers (OpenCode ≥ 2.0.4) — в opencode.json:
+# "plugins": ["superpowers@git+https://github.com/obra/superpowers.git"]
+
+opencode mcp add playwright -- npx -y @playwright/mcp
+npx impeccable install
+# перезапуск OpenCode → «tell me about your superpowers»
