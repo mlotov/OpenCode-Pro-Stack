@@ -30,15 +30,12 @@ OpenCode умеет подхватывать skills из папок с `SKILL.md
 
 ---
 
-## Быстрый старт
-
-```bash
 # Superpowers (OpenCode ≥ 2.0.4) — в opencode.json:
 Порядок: процесс + MCP → coder → designer. Не ставь всё сразу.
 
 1. CORE
-Название	Репо	Зачем
-Context7	upstash/context7	Актуальные доки API
+| Название |	Репо |	Зачем |
+| Context7 |	upstash/context7 |	Актуальные доки API |
 GitHub MCP	github/github-mcp-server	Issues, PR, ветки
 Playwright MCP	microsoft/playwright-mcp	Браузер, тесты UI
 Chrome DevTools MCP	ChromeDevTools/chrome-devtools-mcp	DOM, Network, перф
