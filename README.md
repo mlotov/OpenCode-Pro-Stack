@@ -31,36 +31,6 @@ Skills слишком много, description пересекаются, аген
 3. **MCP** — только через `opencode.json` или `opencode mcp add`. Не в папки skills.
 4. Меньше похожих description — точнее выбор skill.
 
----
-
-## Быстрый старт
-
-1. Superpowers (OpenCode ≥ 2.0.4) — в `opencode.json`:
-
-```json
-{
-  "plugins": ["superpowers@git+https://github.com/obra/superpowers.git"]
-}
-```
-
-2. Базовый MCP:
-
-```text
-opencode mcp add playwright -- npx -y @playwright/mcp
-```
-
-3. Дизайн-слой:
-
-```text
-npx impeccable install
-```
-
-4. Перезапуск OpenCode → `Tell me about your superpowers`
-
-**Порядок:** процесс + MCP → coder → designer. Не ставь всё сразу.
-
----
-
 ## 1. CORE
 
 | Название | Репозиторий | Зачем |
