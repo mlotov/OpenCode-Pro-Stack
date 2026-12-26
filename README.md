@@ -53,7 +53,6 @@ Skills слишком много, description пересекаются, аген
 | **Addy Osmani** | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | Production, review, тесты |
 | **Matt Pocock** | [mattpocock/skills](https://github.com/mattpocock/skills) | TypeScript (выборочно) |
 | **Vercel Skills** | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | React и web guidelines |
-| **Serena** | [oraios/serena](https://github.com/oraios/serena) | MCP, семантика кода |
 | **Graphify** | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Граф проекта |
 | **Ponytail** | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Опционально |
 
@@ -133,7 +132,6 @@ https://github.com/obra/superpowers
 https://github.com/addyosmani/agent-skills
 https://github.com/mattpocock/skills
 https://github.com/vercel-labs/agent-skills
-https://github.com/oraios/serena
 https://github.com/Graphify-Labs/graphify
 https://github.com/DietrichGebert/ponytail
 https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
