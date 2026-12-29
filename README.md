@@ -107,7 +107,7 @@ opencode.json
 |-----|-------------|
 | 1 | Superpowers + Context7 + GitHub MCP |
 | 2 | Playwright (± Chrome DevTools) |
-| 3 | Serena + Graphify |
+| 3 | Graphify |
 | 4 | Coder skills выборочно |
 | 5 | Designer: Pro Max → Impeccable → Frontend Design |
 | 6 | Headroom / Taste / Brand / Ponytail по необходимости |
